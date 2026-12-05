@@ -1,0 +1,1615 @@
+{
+  "$schema": "./schemas/trip-data.schema.json",
+  "schemaVersion": "2.0-lite",
+  "config": {
+    "schemaVersion": "1.0.0",
+    "modules": {
+      "flights": true,
+      "overview": true,
+      "itinerary": true,
+      "driving": true,
+      "todo": true,
+      "ledger": true
+    },
+    "language": "zh-CN",
+    "persistence": {
+      "mode": "local"
+    }
+  },
+  "metadata": {
+    "tripId": "cebu-eight-day-loop",
+    "title": "宿务 8 天逆时针大环线",
+    "language": "zh-CN",
+    "assets": {
+      "routeMaps": [
+        "assets/maps/templates/template-07-compact-basin.webp"
+      ]
+    },
+    "timeZone": "Asia/Manila"
+  },
+  "trip": {
+    "status": "draft",
+    "startDate": "2027-02-14",
+    "endDate": "2027-02-22",
+    "dayCount": 8,
+    "nightCountAway": 8,
+    "countries": [
+      "PH",
+      "CN"
+    ],
+    "primaryDestinationCountries": [
+      "PH"
+    ],
+    "citiesAndAreas": [
+      "宿务",
+      "墨宝",
+      "奥斯洛布",
+      "锡基霍尔",
+      "薄荷（邦劳）"
+    ],
+    "routeSummary": "上海 → 宿务 → 墨宝 → 奥斯洛布 → 锡基霍尔 → 薄荷（邦劳）→ 宿务 → 上海",
+    "groupSize": null,
+    "primaryDestinationName": "宿务"
+  },
+  "flightJourneys": [
+    {
+      "id": "outbound",
+      "title": "去程｜上海—宿务",
+      "status": "pending",
+      "missingFields": [
+        "航班号待补充"
+      ]
+    },
+    {
+      "id": "return",
+      "title": "返程｜宿务—上海",
+      "status": "pending",
+      "missingFields": [
+        "航班号待补充"
+      ]
+    }
+  ],
+  "flights": [
+    {
+      "id": "out-hkg",
+      "journeyId": "outbound",
+      "sequence": 1,
+      "airline": {
+        "nameZh": "待定"
+      },
+      "flightNumber": "待定",
+      "departure": {
+        "airportCode": "PVG",
+        "city": "上海",
+        "date": "2027-02-14",
+        "time": "09:30",
+        "utcOffset": "+08:00"
+      },
+      "arrival": {
+        "airportCode": "HKG",
+        "city": "香港",
+        "date": "2027-02-14",
+        "time": "12:40",
+        "utcOffset": "+08:00"
+      },
+      "placeholder": true
+    },
+    {
+      "id": "out-ceb",
+      "journeyId": "outbound",
+      "sequence": 2,
+      "airline": {
+        "nameZh": "待定"
+      },
+      "flightNumber": "待定",
+      "departure": {
+        "airportCode": "HKG",
+        "city": "香港",
+        "date": "2027-02-14",
+        "time": "15:35",
+        "utcOffset": "+08:00"
+      },
+      "arrival": {
+        "airportCode": "CEB",
+        "city": "宿务",
+        "date": "2027-02-14",
+        "time": "18:20",
+        "utcOffset": "+08:00"
+      },
+      "placeholder": true
+    },
+    {
+      "id": "back-hkg",
+      "journeyId": "return",
+      "sequence": 1,
+      "airline": {
+        "nameZh": "待定"
+      },
+      "flightNumber": "待定",
+      "departure": {
+        "airportCode": "CEB",
+        "city": "宿务",
+        "date": "2027-02-22",
+        "time": "12:25",
+        "utcOffset": "+08:00"
+      },
+      "arrival": {
+        "airportCode": "HKG",
+        "city": "香港",
+        "date": "2027-02-22",
+        "time": "15:20",
+        "utcOffset": "+08:00"
+      },
+      "placeholder": true
+    },
+    {
+      "id": "back-pvg",
+      "journeyId": "return",
+      "sequence": 2,
+      "airline": {
+        "nameZh": "待定"
+      },
+      "flightNumber": "待定",
+      "departure": {
+        "airportCode": "HKG",
+        "city": "香港",
+        "date": "2027-02-22",
+        "time": "21:20",
+        "utcOffset": "+08:00"
+      },
+      "arrival": {
+        "airportCode": "PVG",
+        "city": "上海",
+        "date": "2027-02-22",
+        "time": "23:55",
+        "utcOffset": "+08:00"
+      },
+      "placeholder": true
+    }
+  ],
+  "accommodations": [
+    {
+      "id": "lodging-pending",
+      "name": "住宿待定",
+      "status": "pending"
+    }
+  ],
+  "groundTransport": {
+    "rentalCar": {
+      "status": "pending",
+      "company": "待定",
+      "vehicle": {
+        "example": "摩托车待定",
+        "class": "待定"
+      },
+      "unlimitedKilometers": false,
+      "price": {
+        "currency": "PHP",
+        "payAtCounter": null
+      },
+      "insurance": [],
+      "pickup": {
+        "date": "2027-02-14",
+        "time": "待定",
+        "location": "待定",
+        "address": "待定",
+        "utcOffset": "+08:00"
+      },
+      "dropoff": {
+        "date": "2027-02-22",
+        "time": "待定",
+        "location": "待定",
+        "vehicleReturnPoint": "待定",
+        "deadlineWarning": "待定",
+        "recommendedArrivalTime": "待定",
+        "utcOffset": "+08:00"
+      }
+    },
+    "rentalChecklist": [
+      "摩托车租赁信息待定"
+    ],
+    "drivingNotes": [
+      "岛上摩托自驾安排与证照要求待确认"
+    ],
+    "drivingReferenceLinks": [],
+    "plannedRoadLegs": [],
+    "publicTransitAndRail": []
+  },
+  "days": [
+    {
+      "day": 1,
+      "date": "2027-02-14",
+      "title": "国内→宿务→墨宝",
+      "locations": [
+        "cebu",
+        "moalboal"
+      ],
+      "schedule": [
+        {
+          "id": "d1-1",
+          "time": "09:30",
+          "text": "上海浦东机场 T2 出发，经香港中转，18:20 抵达宿务麦克坦机场 T2；航班号待定",
+          "type": "flight"
+        },
+        {
+          "id": "d1-2",
+          "time": "抵达后",
+          "text": "前往墨宝小镇、办理入住；交通与住宿待定",
+          "type": "transfer"
+        },
+        {
+          "id": "d1-3",
+          "time": "傍晚",
+          "text": "海边餐厅看日落，休整适应",
+          "type": "rest"
+        },
+        {
+          "id": "d1-4",
+          "time": "住宿",
+          "text": "墨宝（待定）",
+          "type": "note"
+        }
+      ]
+    },
+    {
+      "day": 2,
+      "date": "2027-02-15",
+      "title": "墨宝｜沙丁鱼风暴 + 卡瓦山溯溪",
+      "locations": [
+        "moalboal",
+        "oslob"
+      ],
+      "schedule": [
+        {
+          "id": "d2-1",
+          "time": "08:00",
+          "text": "墨宝海滩浮潜/深潜，打卡沙丁鱼风暴",
+          "type": "attraction"
+        },
+        {
+          "id": "d2-2",
+          "time": "11:00",
+          "text": "卡瓦山溯溪；参考 1,700 比索，含跳水（4/7/10 米可选，恐高优先 4 米）、溪降、水下探洞、高空滑索；以现场安排为准",
+          "type": "attraction"
+        },
+        {
+          "id": "d2-3",
+          "time": "结束后",
+          "text": "包车转场前往奥斯洛布；交通待定",
+          "type": "transfer"
+        },
+        {
+          "id": "d2-4",
+          "time": "住宿",
+          "text": "奥斯洛布（鲸鲨村或镇上，待定）",
+          "type": "note"
+        }
+      ]
+    },
+    {
+      "day": 3,
+      "date": "2027-02-16",
+      "title": "奥斯洛布鲸鲨 → 锡基霍尔",
+      "locations": [
+        "oslob",
+        "larena",
+        "sanjuan"
+      ],
+      "schedule": [
+        {
+          "id": "d3-1",
+          "time": "08:00 左右",
+          "text": "鲸鲨同游浮潜；约半小时体验，结束回酒店冲洗换衣",
+          "type": "attraction"
+        },
+        {
+          "id": "d3-2",
+          "time": "下午",
+          "text": "前往拉雷纳码头（锡基霍尔码头）；参考 13:00 船期，建议提前 1 小时到，船票待定",
+          "type": "transfer"
+        },
+        {
+          "id": "d3-3",
+          "time": "登岛后",
+          "text": "码头租摩托前往圣胡安；参考 300–350 比索/日，异地还码头约加 100 比索",
+          "type": "transfer"
+        },
+        {
+          "id": "d3-4",
+          "time": "住宿",
+          "text": "锡基霍尔·圣胡安（待定）",
+          "type": "note"
+        }
+      ]
+    },
+    {
+      "day": 4,
+      "date": "2027-02-17",
+      "title": "锡基霍尔全天摩托环岛",
+      "locations": [
+        "sanjuan",
+        "cambugahay",
+        "tubod"
+      ],
+      "schedule": [
+        {
+          "id": "d4-1",
+          "time": "白天",
+          "text": "坎布加海瀑布 → 树藤跳水 → 悬崖跳水（可请人航拍，约 200 比索参考）→ 林海滩、皮托戈等点位；留意海龟",
+          "type": "attraction"
+        },
+        {
+          "id": "d4-2",
+          "time": "傍晚",
+          "text": "西部海边看日落、海边餐厅晚餐",
+          "type": "rest"
+        },
+        {
+          "id": "d4-3",
+          "time": "住宿",
+          "text": "锡基霍尔（待定）",
+          "type": "note"
+        }
+      ]
+    },
+    {
+      "day": 5,
+      "date": "2027-02-18",
+      "title": "锡基霍尔 → 薄荷岛（邦劳阿罗娜海滩）",
+      "locations": [
+        "sanjuan",
+        "tagbilaran",
+        "panglao"
+      ],
+      "schedule": [
+        {
+          "id": "d5-1",
+          "time": "船期",
+          "text": "参考 08:30 或 14:30；提前购票并提前一小时到码头，实际班次待确认",
+          "type": "transfer"
+        },
+        {
+          "id": "d5-2",
+          "time": "抵达",
+          "text": "塔比拉兰码头乘突突车去阿罗娜海滩；参考 450–500 比索",
+          "type": "transfer"
+        },
+        {
+          "id": "d5-3",
+          "time": "顺路",
+          "text": "薄荷→宿务返程船票待定；预订次日巴里卡萨半日游（约 1,000 比索参考）",
+          "type": "note"
+        },
+        {
+          "id": "d5-4",
+          "time": "下午/晚上",
+          "text": "阿罗娜海滩闲逛、看海及海滩表演",
+          "type": "rest"
+        },
+        {
+          "id": "d5-5",
+          "time": "住宿",
+          "text": "邦劳·阿罗娜海滩（待定）",
+          "type": "note"
+        }
+      ]
+    },
+    {
+      "day": 6,
+      "date": "2027-02-19",
+      "title": "巴里卡萨半日出海",
+      "locations": [
+        "panglao",
+        "balicasag",
+        "virgin",
+        "panglao"
+      ],
+      "schedule": [
+        {
+          "id": "d6-1",
+          "time": "06:00",
+          "text": "码头集合出海",
+          "type": "attraction"
+        },
+        {
+          "id": "d6-2",
+          "time": "清晨",
+          "text": "追海豚",
+          "type": "attraction"
+        },
+        {
+          "id": "d6-3",
+          "time": "上午",
+          "text": "巴里卡萨浮潜：看海龟；视情况寻找杰克风暴",
+          "type": "attraction"
+        },
+        {
+          "id": "d6-4",
+          "time": "上午",
+          "text": "处女岛拖尾沙滩拍照",
+          "type": "attraction"
+        },
+        {
+          "id": "d6-5",
+          "time": "中午后",
+          "text": "回岸休整；住宿：邦劳（待定）",
+          "type": "rest"
+        }
+      ]
+    },
+    {
+      "day": 7,
+      "date": "2027-02-20",
+      "title": "薄荷内陆｜巧克力山 + 眼镜猴保护区",
+      "locations": [
+        "panglao",
+        "chocolate",
+        "tarsier",
+        "tagbilaran",
+        "panglao"
+      ],
+      "schedule": [
+        {
+          "id": "d7-1",
+          "time": "交通",
+          "text": "租摩托自驾内陆（待定）",
+          "type": "transfer"
+        },
+        {
+          "id": "d7-2",
+          "time": "白天",
+          "text": "巧克力山 → 眼镜猴保护区 → 塔比拉兰市区闲逛",
+          "type": "attraction"
+        },
+        {
+          "id": "d7-3",
+          "time": "晚上",
+          "text": "回邦劳休息；住宿待定",
+          "type": "note"
+        }
+      ]
+    },
+    {
+      "day": 8,
+      "date": "2027-02-22",
+      "title": "薄荷岛 → 宿务 → 机场返程",
+      "locations": [
+        "panglao",
+        "tagbilaran",
+        "cebu"
+      ],
+      "schedule": [
+        {
+          "id": "d8-1",
+          "time": "出发前",
+          "text": "塔比拉兰乘船前往宿务；参考早 6 点至傍晚班次较密，船班和船票待定",
+          "type": "transfer"
+        },
+        {
+          "id": "d8-2",
+          "time": "上岸后",
+          "text": "宿务码头乘 Grab 前往麦克坦机场",
+          "type": "transfer"
+        },
+        {
+          "id": "d8-3",
+          "time": "12:25",
+          "text": "宿务麦克坦机场 T2 出发，经香港中转，23:55 抵达上海浦东机场 T2；航班号待定",
+          "type": "flight"
+        }
+      ]
+    }
+  ],
+  "places": [
+    {
+      "id": "cebu",
+      "name": "宿务"
+    },
+    {
+      "id": "moalboal",
+      "name": "墨宝"
+    },
+    {
+      "id": "oslob",
+      "name": "奥斯洛布"
+    },
+    {
+      "id": "larena",
+      "name": "拉雷纳码头"
+    },
+    {
+      "id": "sanjuan",
+      "name": "锡基霍尔·圣胡安"
+    },
+    {
+      "id": "cambugahay",
+      "name": "坎布加海瀑布"
+    },
+    {
+      "id": "tubod",
+      "name": "林海滩"
+    },
+    {
+      "id": "tagbilaran",
+      "name": "塔比拉兰"
+    },
+    {
+      "id": "panglao",
+      "name": "邦劳·阿罗娜海滩"
+    },
+    {
+      "id": "balicasag",
+      "name": "巴里卡萨岛"
+    },
+    {
+      "id": "virgin",
+      "name": "处女岛"
+    },
+    {
+      "id": "chocolate",
+      "name": "巧克力山"
+    },
+    {
+      "id": "tarsier",
+      "name": "眼镜猴保护区"
+    }
+  ],
+  "restaurants": [],
+  "bookingsAndTickets": [],
+  "ticketPlanning": {
+    "statusStorage": "local",
+    "statusStorageNote": "门票状态默认只保存在当前浏览器。",
+    "items": []
+  },
+  "preTrip": {
+    "packingItems": [],
+    "preparationsExplicitlyMentioned": [],
+    "missingNote": "住宿、船票、租车、活动预订及记账资料待定；To Do 暂无具体事项。"
+  },
+  "mapLinks": {
+    "providedGoogleMapsLinks": [],
+    "note": "",
+    "cityLevelNavigationDisabled": false,
+    "navigationPolicy": {
+      "noNavigationTypes": [
+        "flight",
+        "note",
+        "rest"
+      ],
+      "selfNavigationTypes": [
+        "drive",
+        "return",
+        "transfer",
+        "check-in",
+        "check-out",
+        "restaurant",
+        "attraction",
+        "walk",
+        "hike"
+      ]
+    },
+    "navigationPlaces": []
+  },
+  "issuesAndUncertainties": [
+    "航班截图未显示年份，暂按下一次 2 月即 2027 年录入，请确认；8 天行程与 2 月 14 日至 22 日航班日期存在跨度差异。",
+    "截图未显示航班号，暂标待定。",
+    "预算约 3000/人按用户提供记录；币种及是否含机票待确认。",
+    "船期、价格与活动信息为用户提供的参考，实际安排待确认。"
+  ],
+  "map": {
+    "schemaVersion": "1.0-lite",
+    "mapMode": "template-auto",
+    "templateId": "auto",
+    "disclaimer": "本图仅表达地点的相对方位与路线顺序，不代表真实比例或精确地理边界。",
+    "places": [
+      {
+        "id": "cebu",
+        "countryCode": "PH",
+        "geo": {
+          "lat": 10.3157,
+          "lng": 123.8854
+        }
+      },
+      {
+        "id": "moalboal",
+        "countryCode": "PH",
+        "geo": {
+          "lat": 9.943,
+          "lng": 123.399
+        }
+      },
+      {
+        "id": "oslob",
+        "countryCode": "PH",
+        "geo": {
+          "lat": 9.52,
+          "lng": 123.43
+        }
+      },
+      {
+        "id": "larena",
+        "countryCode": "PH",
+        "geo": {
+          "lat": 9.245,
+          "lng": 123.597
+        }
+      },
+      {
+        "id": "sanjuan",
+        "countryCode": "PH",
+        "geo": {
+          "lat": 9.16,
+          "lng": 123.49
+        }
+      },
+      {
+        "id": "cambugahay",
+        "countryCode": "PH",
+        "geo": {
+          "lat": 9.18,
+          "lng": 123.59
+        }
+      },
+      {
+        "id": "tubod",
+        "countryCode": "PH",
+        "geo": {
+          "lat": 9.13,
+          "lng": 123.52
+        }
+      },
+      {
+        "id": "tagbilaran",
+        "countryCode": "PH",
+        "geo": {
+          "lat": 9.65,
+          "lng": 123.85
+        }
+      },
+      {
+        "id": "panglao",
+        "countryCode": "PH",
+        "geo": {
+          "lat": 9.55,
+          "lng": 123.77
+        }
+      },
+      {
+        "id": "balicasag",
+        "countryCode": "PH",
+        "geo": {
+          "lat": 9.52,
+          "lng": 123.69
+        }
+      },
+      {
+        "id": "virgin",
+        "countryCode": "PH",
+        "geo": {
+          "lat": 9.56,
+          "lng": 123.72
+        }
+      },
+      {
+        "id": "chocolate",
+        "countryCode": "PH",
+        "geo": {
+          "lat": 9.92,
+          "lng": 124.16
+        }
+      },
+      {
+        "id": "tarsier",
+        "countryCode": "PH",
+        "geo": {
+          "lat": 9.66,
+          "lng": 124.07
+        }
+      }
+    ],
+    "routes": [
+      {
+        "day": 1,
+        "placeIds": [
+          "cebu",
+          "moalboal"
+        ]
+      },
+      {
+        "day": 2,
+        "placeIds": [
+          "moalboal",
+          "oslob"
+        ]
+      },
+      {
+        "day": 3,
+        "placeIds": [
+          "oslob",
+          "larena",
+          "sanjuan"
+        ]
+      },
+      {
+        "day": 4,
+        "placeIds": [
+          "sanjuan",
+          "cambugahay",
+          "tubod"
+        ]
+      },
+      {
+        "day": 5,
+        "placeIds": [
+          "sanjuan",
+          "tagbilaran",
+          "panglao"
+        ]
+      },
+      {
+        "day": 6,
+        "placeIds": [
+          "panglao",
+          "balicasag",
+          "virgin",
+          "panglao"
+        ]
+      },
+      {
+        "day": 7,
+        "placeIds": [
+          "panglao",
+          "chocolate",
+          "tarsier",
+          "tagbilaran",
+          "panglao"
+        ]
+      },
+      {
+        "day": 8,
+        "placeIds": [
+          "panglao",
+          "tagbilaran",
+          "cebu"
+        ]
+      }
+    ],
+    "dailyRoutes": [
+      {
+        "day": 1,
+        "placeIds": [
+          "cebu",
+          "moalboal"
+        ]
+      },
+      {
+        "day": 2,
+        "placeIds": [
+          "moalboal",
+          "oslob"
+        ]
+      },
+      {
+        "day": 3,
+        "placeIds": [
+          "oslob",
+          "larena",
+          "sanjuan"
+        ]
+      },
+      {
+        "day": 4,
+        "placeIds": [
+          "sanjuan",
+          "cambugahay",
+          "tubod"
+        ]
+      },
+      {
+        "day": 5,
+        "placeIds": [
+          "sanjuan",
+          "tagbilaran",
+          "panglao"
+        ]
+      },
+      {
+        "day": 6,
+        "placeIds": [
+          "panglao",
+          "balicasag",
+          "virgin",
+          "panglao"
+        ]
+      },
+      {
+        "day": 7,
+        "placeIds": [
+          "panglao",
+          "chocolate",
+          "tarsier",
+          "tagbilaran",
+          "panglao"
+        ]
+      },
+      {
+        "day": 8,
+        "placeIds": [
+          "panglao",
+          "tagbilaran",
+          "cebu"
+        ]
+      }
+    ],
+    "region": {
+      "id": "philippines-visayas",
+      "label": "菲律宾中部"
+    },
+    "defaultRegionId": "philippines-visayas"
+  },
+  "routeMap": {
+    "defaultRegionId": "philippines-visayas",
+    "regions": [
+      {
+        "id": "philippines-visayas",
+        "label": "菲律宾中部",
+        "scope": "template-schematic",
+        "mapMode": "frozen-template",
+        "templateId": "compact-basin",
+        "mapModeReason": "north-south-route",
+        "mapModeMetrics": {
+          "placeCount": 13,
+          "geoPlaceCount": 13,
+          "widthKm": 83.3,
+          "heightKm": 131.61,
+          "spanKm": 137.79,
+          "averageNearestKm": 18.34,
+          "components": 1,
+          "largestLegKm": 74.12,
+          "jumpRatio": 4.92
+        },
+        "days": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "canvas": {
+          "width": 1448,
+          "height": 1086
+        },
+        "projection": {
+          "type": "relative-schematic",
+          "bounds": null
+        },
+        "baseImage": "assets/maps/templates/template-07-compact-basin.webp",
+        "title": "菲律宾中部 · 旅行路线",
+        "ariaLabel": "菲律宾中部模板化旅行路线示意图，共8天",
+        "disclaimer": "本图仅表达地点的相对方位与路线顺序，不代表真实比例或精确地理边界。",
+        "heading": {
+          "text": "菲律宾中部",
+          "x": 33,
+          "y": 105,
+          "size": 40
+        },
+        "legend": {
+          "x": 35,
+          "y": 168,
+          "gap": 43
+        },
+        "annotations": [],
+        "routes": [
+          {
+            "day": 1,
+            "color": "#397dc1",
+            "placeIds": [
+              "cebu",
+              "moalboal"
+            ],
+            "paths": [
+              "M773.27 222.6 C708.5 310.9 625.3 375.6 528.61 412.71"
+            ],
+            "overviewPaths": [
+              "M773.27 222.6 C708.5 310.9 625.3 375.6 528.61 412.71"
+            ]
+          },
+          {
+            "day": 2,
+            "color": "#e77e22",
+            "placeIds": [
+              "moalboal",
+              "oslob"
+            ],
+            "paths": [
+              "M528.61 412.71 C511.7 487.2 516.3 560.4 542.16 627.9"
+            ],
+            "overviewPaths": [
+              "M528.61 412.71 C511.7 487.2 516.3 560.4 542.16 627.9"
+            ]
+          },
+          {
+            "day": 3,
+            "color": "#618344",
+            "placeIds": [
+              "oslob",
+              "larena",
+              "sanjuan"
+            ],
+            "paths": [
+              "M542.16 627.9 C579.5 662.7 604.4 704.8 615.45 751.78 C580.5 756.1 549.5 769.6 524.27 791.39"
+            ],
+            "overviewPaths": [
+              "M542.16 627.9 C579.5 662.7 604.4 704.8 615.45 751.78 C580.5 756.1 549.5 769.6 524.27 791.39"
+            ]
+          },
+          {
+            "day": 4,
+            "color": "#209aaa",
+            "placeIds": [
+              "sanjuan",
+              "cambugahay",
+              "tubod"
+            ],
+            "paths": [
+              "M524.27 791.39 C575.0 817.9 628.8 828.6 682.58 822.76 C655.5 844.9 624.5 857.9 591.6 861"
+            ],
+            "overviewPaths": [
+              "M524.27 791.39 C575.0 817.9 628.8 828.6 682.58 822.76 C655.5 844.9 624.5 857.9 591.6 861"
+            ]
+          },
+          {
+            "day": 5,
+            "color": "#8865a5",
+            "placeIds": [
+              "sanjuan",
+              "tagbilaran",
+              "panglao"
+            ],
+            "paths": [
+              "M524.27 791.39 C587.6 685.2 672.2 600.1 773.06 541.21 C752.8 570.3 741.9 602.6 741.24 636.12"
+            ],
+            "overviewPaths": [
+              "M524.27 791.39 C587.6 685.2 672.2 600.1 773.06 541.21 C752.8 570.3 741.9 602.6 741.24 636.12"
+            ]
+          },
+          {
+            "day": 6,
+            "color": "#df6185",
+            "placeIds": [
+              "panglao",
+              "balicasag",
+              "virgin",
+              "panglao"
+            ],
+            "paths": [
+              "M741.24 636.12 C705.9 632.3 672.3 638.3 642.4 653.83 C644.7 619.2 656.1 587.9 676.1 561.89 C690.8 593.6 713.0 618.9 741.24 636.12"
+            ],
+            "overviewPaths": []
+          },
+          {
+            "day": 7,
+            "color": "#397dc1",
+            "placeIds": [
+              "panglao",
+              "chocolate",
+              "tarsier",
+              "tagbilaran",
+              "panglao"
+            ],
+            "paths": [
+              "M741.24 636.12 C777.9 547.1 835.8 475.2 911.39 424.44 C885.2 466.3 872.5 511.9 873.94 558.56 C837.9 562.7 803.6 556.9 773.06 541.21 C752.8 570.3 741.9 602.6 741.24 636.12"
+            ],
+            "overviewPaths": [
+              "M741.24 636.12 C778.6 596.5 823.7 570.1 873.94 558.56 C841.4 542.6 807.1 536.7 773.06 541.21 C771.7 576.7 760.9 608.9 741.24 636.12"
+            ]
+          },
+          {
+            "day": 8,
+            "color": "#e77e22",
+            "placeIds": [
+              "panglao",
+              "tagbilaran",
+              "cebu"
+            ],
+            "paths": [
+              "M741.24 636.12 C761.5 607.0 772.4 574.8 773.06 541.21 C743.1 432.9 743.2 324.5 773.27 222.6"
+            ],
+            "overviewPaths": [
+              "M741.24 636.12 C761.5 607.0 772.4 574.8 773.06 541.21 C743.1 432.9 743.2 324.5 773.27 222.6"
+            ]
+          }
+        ],
+        "places": [
+          {
+            "id": "cebu",
+            "x": 773.27,
+            "y": 222.6,
+            "color": "#397dc1",
+            "tx": 805.27,
+            "ty": 190.6,
+            "size": 24,
+            "anchor": "start",
+            "lines": [
+              "cebu"
+            ],
+            "query": "cebu 菲律宾中部",
+            "geo": {
+              "lat": 10.3157,
+              "lng": 123.8854
+            },
+            "days": [
+              1,
+              8
+            ]
+          },
+          {
+            "id": "moalboal",
+            "x": 528.61,
+            "y": 412.71,
+            "color": "#397dc1",
+            "tx": 496.61,
+            "ty": 462.71,
+            "size": 24,
+            "anchor": "end",
+            "lines": [
+              "moalboal"
+            ],
+            "query": "moalboal 菲律宾中部",
+            "geo": {
+              "lat": 9.943,
+              "lng": 123.399
+            },
+            "days": [
+              1,
+              2
+            ]
+          },
+          {
+            "id": "oslob",
+            "x": 542.16,
+            "y": 627.9,
+            "color": "#e77e22",
+            "tx": 464.16,
+            "ty": 565.9,
+            "size": 24,
+            "anchor": "end",
+            "lines": [
+              "oslob"
+            ],
+            "query": "oslob 菲律宾中部",
+            "geo": {
+              "lat": 9.52,
+              "lng": 123.43
+            },
+            "days": [
+              2,
+              3
+            ]
+          },
+          {
+            "id": "larena",
+            "x": 615.45,
+            "y": 751.78,
+            "color": "#618344",
+            "tx": 537.45,
+            "ty": 689.78,
+            "size": 24,
+            "anchor": "end",
+            "lines": [
+              "larena"
+            ],
+            "query": "larena 菲律宾中部",
+            "geo": {
+              "lat": 9.245,
+              "lng": 123.597
+            },
+            "days": [
+              3
+            ]
+          },
+          {
+            "id": "sanjuan",
+            "x": 524.27,
+            "y": 791.39,
+            "color": "#618344",
+            "tx": 662.27,
+            "ty": 703.39,
+            "size": 24,
+            "anchor": "start",
+            "lines": [
+              "sanjuan"
+            ],
+            "query": "sanjuan 菲律宾中部",
+            "geo": {
+              "lat": 9.16,
+              "lng": 123.49
+            },
+            "days": [
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "id": "cambugahay",
+            "x": 682.58,
+            "y": 822.76,
+            "color": "#209aaa",
+            "tx": 820.58,
+            "ty": 924.76,
+            "size": 24,
+            "anchor": "start",
+            "lines": [
+              "cambugahay"
+            ],
+            "query": "cambugahay 菲律宾中部",
+            "geo": {
+              "lat": 9.18,
+              "lng": 123.59
+            },
+            "days": [
+              4
+            ]
+          },
+          {
+            "id": "tubod",
+            "x": 591.6,
+            "y": 861,
+            "color": "#209aaa",
+            "tx": 623.6,
+            "ty": 911,
+            "size": 24,
+            "anchor": "start",
+            "lines": [
+              "tubod"
+            ],
+            "query": "tubod 菲律宾中部",
+            "geo": {
+              "lat": 9.13,
+              "lng": 123.52
+            },
+            "days": [
+              4
+            ]
+          },
+          {
+            "id": "tagbilaran",
+            "x": 773.06,
+            "y": 541.21,
+            "color": "#8865a5",
+            "tx": 741.06,
+            "ty": 509.21,
+            "size": 24,
+            "anchor": "end",
+            "lines": [
+              "tagbilaran"
+            ],
+            "query": "tagbilaran 菲律宾中部",
+            "geo": {
+              "lat": 9.65,
+              "lng": 123.85
+            },
+            "days": [
+              5,
+              7,
+              8
+            ]
+          },
+          {
+            "id": "panglao",
+            "x": 741.24,
+            "y": 636.12,
+            "color": "#8865a5",
+            "tx": 819.24,
+            "ty": 712.12,
+            "size": 24,
+            "anchor": "start",
+            "lines": [
+              "panglao"
+            ],
+            "query": "panglao 菲律宾中部",
+            "geo": {
+              "lat": 9.55,
+              "lng": 123.77
+            },
+            "days": [
+              5,
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "id": "balicasag",
+            "x": 642.4,
+            "y": 653.83,
+            "color": "#df6185",
+            "tx": 504.4,
+            "ty": 755.83,
+            "size": 24,
+            "anchor": "end",
+            "lines": [
+              "balicasag"
+            ],
+            "query": "balicasag 菲律宾中部",
+            "geo": {
+              "lat": 9.52,
+              "lng": 123.69
+            },
+            "days": [
+              6
+            ]
+          },
+          {
+            "id": "virgin",
+            "x": 676.1,
+            "y": 561.89,
+            "color": "#df6185",
+            "tx": 814.1,
+            "ty": 473.89,
+            "size": 24,
+            "anchor": "start",
+            "lines": [
+              "virgin"
+            ],
+            "query": "virgin 菲律宾中部",
+            "geo": {
+              "lat": 9.56,
+              "lng": 123.72
+            },
+            "days": [
+              6
+            ]
+          },
+          {
+            "id": "chocolate",
+            "x": 911.39,
+            "y": 424.44,
+            "color": "#397dc1",
+            "tx": 1049.39,
+            "ty": 526.44,
+            "size": 24,
+            "anchor": "start",
+            "lines": [
+              "chocolate"
+            ],
+            "query": "chocolate 菲律宾中部",
+            "geo": {
+              "lat": 9.92,
+              "lng": 124.16
+            },
+            "days": [
+              7
+            ]
+          },
+          {
+            "id": "tarsier",
+            "x": 873.94,
+            "y": 558.56,
+            "color": "#397dc1",
+            "tx": 905.94,
+            "ty": 608.56,
+            "size": 24,
+            "anchor": "start",
+            "lines": [
+              "tarsier"
+            ],
+            "query": "tarsier 菲律宾中部",
+            "geo": {
+              "lat": 9.66,
+              "lng": 124.07
+            },
+            "days": [
+              7
+            ]
+          }
+        ],
+        "overviewPlaceIds": [
+          "cebu",
+          "moalboal",
+          "oslob",
+          "larena",
+          "sanjuan",
+          "cambugahay",
+          "tubod",
+          "tagbilaran",
+          "panglao",
+          "tarsier"
+        ],
+        "dailyLayouts": {
+          "1": {
+            "places": [
+              "cebu",
+              "moalboal"
+            ],
+            "labels": {
+              "cebu": {
+                "x": 805.27,
+                "y": 190.6,
+                "anchor": "start"
+              },
+              "moalboal": {
+                "x": 496.61,
+                "y": 462.71,
+                "anchor": "end"
+              }
+            },
+            "transport": [
+              {
+                "items": [],
+                "x": 650.94,
+                "y": 317.65
+              }
+            ]
+          },
+          "2": {
+            "places": [
+              "moalboal",
+              "oslob"
+            ],
+            "labels": {
+              "moalboal": {
+                "x": 496.61,
+                "y": 462.71,
+                "anchor": "end"
+              },
+              "oslob": {
+                "x": 464.16,
+                "y": 565.9,
+                "anchor": "end"
+              }
+            },
+            "transport": [
+              {
+                "items": [],
+                "x": 535.38,
+                "y": 520.3
+              }
+            ]
+          },
+          "3": {
+            "places": [
+              "oslob",
+              "larena",
+              "sanjuan"
+            ],
+            "labels": {
+              "oslob": {
+                "x": 464.16,
+                "y": 565.9,
+                "anchor": "end"
+              },
+              "larena": {
+                "x": 537.45,
+                "y": 689.78,
+                "anchor": "end"
+              },
+              "sanjuan": {
+                "x": 662.27,
+                "y": 703.39,
+                "anchor": "start"
+              }
+            },
+            "transport": [
+              {
+                "items": [],
+                "x": 578.81,
+                "y": 689.84
+              },
+              {
+                "items": [],
+                "x": 569.86,
+                "y": 771.59
+              }
+            ]
+          },
+          "4": {
+            "places": [
+              "sanjuan",
+              "cambugahay",
+              "tubod"
+            ],
+            "labels": {
+              "sanjuan": {
+                "x": 662.27,
+                "y": 703.39,
+                "anchor": "start"
+              },
+              "cambugahay": {
+                "x": 820.58,
+                "y": 924.76,
+                "anchor": "start"
+              },
+              "tubod": {
+                "x": 623.6,
+                "y": 911,
+                "anchor": "start"
+              }
+            },
+            "transport": [
+              {
+                "items": [],
+                "x": 603.42,
+                "y": 807.08
+              },
+              {
+                "items": [],
+                "x": 637.09,
+                "y": 841.88
+              }
+            ]
+          },
+          "5": {
+            "places": [
+              "sanjuan",
+              "tagbilaran",
+              "panglao"
+            ],
+            "labels": {
+              "sanjuan": {
+                "x": 662.27,
+                "y": 703.39,
+                "anchor": "start"
+              },
+              "tagbilaran": {
+                "x": 741.06,
+                "y": 509.21,
+                "anchor": "end"
+              },
+              "panglao": {
+                "x": 819.24,
+                "y": 712.12,
+                "anchor": "start"
+              }
+            },
+            "transport": [
+              {
+                "items": [],
+                "x": 648.66,
+                "y": 666.3
+              },
+              {
+                "items": [],
+                "x": 757.15,
+                "y": 588.66
+              }
+            ]
+          },
+          "6": {
+            "places": [
+              "panglao",
+              "balicasag",
+              "virgin"
+            ],
+            "labels": {
+              "panglao": {
+                "x": 819.24,
+                "y": 712.12,
+                "anchor": "start"
+              },
+              "balicasag": {
+                "x": 504.4,
+                "y": 755.83,
+                "anchor": "end"
+              },
+              "virgin": {
+                "x": 814.1,
+                "y": 473.89,
+                "anchor": "start"
+              }
+            },
+            "transport": [
+              {
+                "items": [],
+                "x": 691.82,
+                "y": 644.98
+              },
+              {
+                "items": [],
+                "x": 659.25,
+                "y": 607.86
+              },
+              {
+                "items": [],
+                "x": 708.67,
+                "y": 599
+              }
+            ]
+          },
+          "7": {
+            "places": [
+              "panglao",
+              "chocolate",
+              "tarsier",
+              "tagbilaran"
+            ],
+            "labels": {
+              "panglao": {
+                "x": 819.24,
+                "y": 712.12,
+                "anchor": "start"
+              },
+              "chocolate": {
+                "x": 1049.39,
+                "y": 526.44,
+                "anchor": "start"
+              },
+              "tarsier": {
+                "x": 905.94,
+                "y": 608.56,
+                "anchor": "start"
+              },
+              "tagbilaran": {
+                "x": 741.06,
+                "y": 509.21,
+                "anchor": "end"
+              }
+            },
+            "transport": [
+              {
+                "items": [],
+                "x": 826.32,
+                "y": 530.28
+              },
+              {
+                "items": [],
+                "x": 892.66,
+                "y": 491.5
+              },
+              {
+                "items": [],
+                "x": 823.5,
+                "y": 549.88
+              },
+              {
+                "items": [],
+                "x": 757.15,
+                "y": 588.66
+              }
+            ]
+          },
+          "8": {
+            "places": [
+              "panglao",
+              "tagbilaran",
+              "cebu"
+            ],
+            "labels": {
+              "panglao": {
+                "x": 819.24,
+                "y": 712.12,
+                "anchor": "start"
+              },
+              "tagbilaran": {
+                "x": 741.06,
+                "y": 509.21,
+                "anchor": "end"
+              },
+              "cebu": {
+                "x": 805.27,
+                "y": 190.6,
+                "anchor": "start"
+              }
+            },
+            "transport": [
+              {
+                "items": [],
+                "x": 757.15,
+                "y": 588.66
+              },
+              {
+                "items": [],
+                "x": 773.16,
+                "y": 381.91
+              }
+            ]
+          }
+        }
+      }
+    ]
+  }
+}
