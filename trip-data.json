@@ -34,8 +34,12 @@
     "dayCount": 8,
     "nightCountAway": 7,
     "countries": [
-      "PH",
-      "CN"
+      {
+        "code": "PH",
+        "name": "Philippines",
+        "nameZh": "菲律宾",
+        "nameEn": "Philippines"
+      }
     ],
     "primaryDestinationCountries": [
       "PH"
@@ -49,7 +53,7 @@
     ],
     "routeSummary": "南京 → 香港 → 宿务 → 墨宝 → 奥斯洛布 → 锡基霍尔 → 薄荷（邦劳）→ 宿务",
     "groupSize": null,
-    "primaryDestinationName": "宿务"
+    "primaryDestinationName": "菲律宾·宿务"
   },
   "flightJourneys": [
     {
@@ -71,16 +75,16 @@
       "flightNumber": "CX353",
       "departure": {
         "airportCode": "NKG",
-        "city": "南京",
+        "city": "南京禄口 T2",
         "date": "2027-02-14",
-        "time": "待确认",
+        "time": "08:20",
         "utcOffset": "+08:00"
       },
       "arrival": {
         "airportCode": "HKG",
-        "city": "香港",
+        "city": "香港 T1",
         "date": "2027-02-14",
-        "time": "待确认",
+        "time": "11:05",
         "utcOffset": "+08:00"
       }
     },
@@ -95,16 +99,16 @@
       "flightNumber": "CX915",
       "departure": {
         "airportCode": "HKG",
-        "city": "香港",
+        "city": "香港 T1",
         "date": "2027-02-14",
-        "time": "待确认",
+        "time": "15:35",
         "utcOffset": "+08:00"
       },
       "arrival": {
         "airportCode": "CEB",
-        "city": "宿务",
+        "city": "宿务麦克坦 T2",
         "date": "2027-02-14",
-        "time": "06:30",
+        "time": "18:20",
         "utcOffset": "+08:00"
       }
     }
