@@ -458,6 +458,7 @@ function dayCard(day) {
         <span class="schedule-time">${escapeHtml(item.time)}</span>
         <div class="schedule-content">
           <div class="schedule-text">${escapeHtml(item.text)}</div>
+          ${item.image ? `<figure class="schedule-photo"><img src="${escapeHtml(item.image.src)}" alt="${escapeHtml(item.image.alt || item.text)}" loading="lazy"><figcaption>${escapeHtml(item.image.credit || "图片来源")}${item.image.source ? ` · <a href="${escapeHtml(item.image.source)}" target="_blank" rel="noopener noreferrer">图片来源与授权</a>` : ""}</figcaption></figure>` : ""}
           ${scheduleTickets}
           ${mapLinks ? `<div class="schedule-map-links">${mapLinks}</div>` : ""}
         </div>
