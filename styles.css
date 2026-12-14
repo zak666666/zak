@@ -457,3 +457,6 @@ button:focus-visible,a:focus-visible {outline:2px solid var(--lake);outline-offs
 .schedule-photo img { display:block; width:100%; max-height:360px; object-fit:cover; }
 .schedule-photo figcaption { padding:7px 10px; color:var(--muted); font-size:11px; line-height:1.5; }
 .schedule-photo a { color:var(--lake); }
+
+.schedule-reference-links { display:flex; flex-wrap:wrap; gap:8px; margin:8px 0; }
+.schedule-reference-links a { display:inline-flex; align-items:center; min-height:32px; padding:5px 10px; border:1px solid var(--line); border-radius:999px; color:var(--lake); background:rgba(255,255,255,.76); font-size:12px; text-decoration:none; }

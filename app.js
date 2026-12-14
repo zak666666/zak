@@ -459,6 +459,7 @@ function dayCard(day) {
         <div class="schedule-content">
           <div class="schedule-text">${escapeHtml(item.text)}</div>
           ${item.image ? `<figure class="schedule-photo"><img src="${escapeHtml(item.image.src)}" alt="${escapeHtml(item.image.alt || item.text)}" loading="lazy"><figcaption>${escapeHtml(item.image.credit || "图片来源")}${item.image.source ? ` · <a href="${escapeHtml(item.image.source)}" target="_blank" rel="noopener noreferrer">图片来源与授权</a>` : ""}</figcaption></figure>` : ""}
+          ${item.links?.length ? `<div class="schedule-reference-links">${item.links.filter((link) => /^https:\/\//i.test(link.url || "")).map((link) => `<a href="${escapeHtml(link.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(link.label || "打开链接")} ↗</a>`).join("")}</div>` : ""}
           ${scheduleTickets}
           ${mapLinks ? `<div class="schedule-map-links">${mapLinks}</div>` : ""}
         </div>
